@@ -1,0 +1,321 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trabajo Final</title>
+  <style>
+    /* Estilos generales */
+    body {
+      font-family: "Times New Roman", serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f4f4f9;
+      text-align: center; /* centra todos los textos */
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a237e, #3949ab);
+      color: white;
+      padding: 80px 20px;
+    }
+
+    /* Contenedor del título con logo */
+    .titulo-con-logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px; /* espacio entre el texto y la imagen */
+      flex-wrap: wrap;
+    }
+
+    .titulo-con-logo img {
+      width: 150px; /* 👈 cambia este valor para hacer la imagen más chica o grande */
+      height: auto;
+
+      box-shadow: 0 20px 20px rgba(0,0,0,0.4);
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2em;
+    }
+
+    nav {
+      background: #111;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffeb3b;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    /* Historia */
+    .about {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .about-text {
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .about-images {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .about-images img {
+      width: 300px; /* mismo tamaño */
+      height: 300px; /* cuadradas */
+      object-fit: cover; /* recorta proporcional */
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    /* Tarjetas */
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-top: 20px;
+      align-items: center;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      max-width: 700px;
+      text-align: center;
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    /* Galería general */
+    .gallery {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 15px;
+      flex-wrap: wrap;
+    }
+
+    .gallery img {
+      width: 30%;
+      border-radius: 8px;
+    }
+
+    /* SOLO para galería de Servicios */
+    .gallery.servicios img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    }
+
+    /* Contacto */
+    .contacto {
+      background: #1a237e;
+      color: white;
+      padding: 40px 20px;
+      border-top-left-radius: 40px;
+      border-top-right-radius: 40px;
+    }
+
+    .contacto h2 {
+      margin-bottom: 20px;
+      font-size: 2em;
+    }
+
+    .contacto p {
+      font-size: 1.2em;
+      margin: 10px 0;
+    }
+
+    .contacto a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 25px;
+      background: #1877f2;
+      color: white;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .contacto a:hover {
+      background: #0d5ec4;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* Video */
+    .video-final {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .video-final h2 {
+      margin-bottom: 20px;
+      font-size: 2em;
+    }
+
+    .video-final iframe, 
+    .video-final video {
+      width: 100%;
+      max-width: 800px;
+      height: 450px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+   <!-- Encabezado con insignia al costado -->
+  <header id="inicio">
+    <div class="titulo-con-logo">
+      <img src="imagenes/ins.jpg" alt="Insignia Virgen">
+      <div class="titulo-texto">
+        <h1>Banda Juventud Santa Cecilia Pucusana</h1>
+        <p>Tradición y Música</p>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Sobre Nosotros</a>
+    <a href="#presentaciones">Proyectos</a>
+    <a href="#noticias">Noticias</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- Historia -->
+  <section id="nosotros" class="about">
+    <h2>Nuestra Historia</h2>
+    <div class="about-text">
+      <p>La Banda de Músicos "Juventud Santa Cecilia de Pucusana", fue creada el 22 de Noviembre del año 2002, teniendo como integrantes a: Luis Jesus Aguilar Arias, Mario Celestino Caycho Cuba, Harold Lara Laguna, Danilo Caycho Cuba y Sebastian Caycho Yataco.</p>
+      <p>La Banda de músicos fue creada para seguir el legado de nuestros antecesores músicos del distrito como: Noe Ruiz Caycho, Giovani Berrocal, Víctor Caycho Cuba, Juan Angel Ávalos Martínez, Manuel Navarro, amigos y maestros que dieron pie para seguir sus pasos en el arte musical. Además, la idea de la banda es difundir el arte musical, así como ser parte de la costumbre y tradición de Pucusana, acompañando sus fiestas religiosas, sociales y culturales.</p>
+      <p>Con pasión y disciplina, interpretamos un amplio repertorio que mantiene viva la identidad cultural de Pucusana.</p>
+    </div>
+
+    <div class="about-images">
+      <div>
+        <h3>Antecesores</h3>
+        <img src="imagenes/ante.jpeg" alt="Antecesores Musicales">
+      </div>
+      <div>
+        <h3>Miembros Originales</h3>
+        <img src="imagenes/aabb0611-c225-45a8-861a-5908c7880741.jpeg" alt="Miembros Originales">
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section id="presentaciones">
+    <h2>Presentaciones</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Fiestas Patronales</h3>
+        <p>Participamos en las festividades religiosas en honor a los Santos Patronos, acompañando con música y devoción. Nuestras presentaciones resaltan la fe, la tradición y la solemnidad de estas importantes conmemoraciones.</p>
+        <div style="display: flex; justify-content: center; gap: 20px; margin-top: 20px;">
+          <img src="imagenes/fies 1.jpg" alt="Imagen 1" style="width: 300px; height: 200px; object-fit: cover; border-radius: 10px;">
+          <img src="imagenes/pre 2.jpg" alt="Imagen 2" style="width: 300px; height: 200px; object-fit: cover; border-radius: 10px;">
+          <img src="imagenes/e1d56658-e60e-4ab1-b2a4-9f2f6bb35f5c.jpeg" alt="Imagen 3" style="width: 300px; height: 200px; object-fit: cover; border-radius: 10px;">
+        </div>
+      </div>
+      <div class="card">
+        <h3>Conciertos en Vivo</h3>
+        <p>resentaciones en nuestra Plaza Miguel Grau y eventos especiales para toda la comunidad pucusaneña.</p>
+        <div class="gallery">
+          <img src="imagenes/CON 1.jpg" alt="Concierto 1">
+          <img src="imagenes/d45a6547-a603-481d-8a32-b159b7c57aa0.jpeg" alt="Concierto 2">
+          <img src="imagenes/d40961dd-1ca1-4827-a4dd-0528ead4b61f.jpeg" alt="Concierto 3">
+        </div>
+      </div>
+      <div class="card">
+        <h3>Servicios</h3>
+        <p>Listos para acompañarte en cada momento especial. Tocamos con alegría, llevando música y emoción para crear un ambiente único e inolvidable en tu gran día.</p>
+        <div class="gallery servicios">
+          <img src="imagenes/tra1.jpg" alt="Ensayo 1">
+          <img src="imagenes/tra2.jpeg" alt="Ensayo 2">
+          <img src="imagenes/tra3.jpeg" alt="Ensayo 3">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Noticias -->
+  <section id="noticias">
+    <h2>Dato Importante</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Santa Cecilia: Patrona de los Músicos</h3>
+        <p>Cada 22 de noviembre, celebramos con alegría a Santa Cecilia, patrona de los músicos. En Pucusana, esta fecha es especial: se realiza una misa solemne, seguida de una procesión donde la banda y otros músicos rinden homenaje a su patrona.</p>
+        <p>Santa Cecilia simboliza la conexión entre la fe y el arte musical, inspirando a generaciones a expresar su espiritualidad a través de la música. Esta festividad no solo honra a los músicos, sino que también fortalece la identidad cultural de nuestra comunidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <p>📞 943001213 - 992415057 - 991969308</p>
+    <a href="https://www.facebook.com/Banda-Juventud-Santa-Cecilia-Pucusana" target="_blank">
+      📘 Síguenos en Facebook
+    </a>
+  </section>
+
+  <!-- Sección Video -->
+  <section class="video-final">
+    <h2>Nuestra Música</h2>
+    <video controls>
+      <source src="videos/resumen banda.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Banda Juventud Santa Cecilia de Pucusana</p>
+  </footer>
+
+</body>
+</html>
+
